@@ -38,22 +38,22 @@ Total: **404,145** lines of code across **3980** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 28,397 · **Forks**: 3,046 · **Open issues**: 1,619 · **Contributors**: 60
+- **Stars**: 28,401 · **Forks**: 3,046 · **Open issues**: 1,619 · **Contributors**: 60
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 875 · **Open PRs**: 91 · **Closed issues**: 1532 · **Open issues**: 87 · **Commits**: 5205
+- **Releases**: 13 · **Merged PRs**: 875 · **Open PRs**: 106 · **Closed issues**: 1532 · **Open issues**: 87 · **Commits**: 5205
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 4 | 0 | 6 | 0 |
-| last60d | 2026-10-28 | 1 | 2 | 6 | 0 | 15 | 2 |
-| 90d | 2026-09-28 | 2 | 13 | 11 | 1 | 23 | 59 |
-| last180d | 2026-06-30 | 13 | 444 | 91 | 316 | 86 | 867 |
-| 360d | 2026-01-01 | 13 | 448 | 91 | 355 | 87 | 891 |
-| last720d | 2025-01-06 | 13 | 452 | 91 | 454 | 87 | 1359 |
+| 30d | 2026-11-29 | 0 | 0 | 19 | 0 | 6 | 0 |
+| last60d | 2026-10-30 | 0 | 2 | 21 | 0 | 15 | 1 |
+| 90d | 2026-09-30 | 2 | 12 | 26 | 1 | 23 | 51 |
+| last180d | 2026-07-02 | 13 | 444 | 106 | 314 | 86 | 867 |
+| 360d | 2026-01-03 | 13 | 448 | 106 | 355 | 87 | 891 |
+| last720d | 2025-01-08 | 13 | 452 | 106 | 452 | 87 | 1358 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for Chat2DB lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T04:46:49Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:19:34Z._
